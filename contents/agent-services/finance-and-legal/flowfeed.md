@@ -1,6 +1,7 @@
 ---
 name: "FlowFeed"
 link: "https://flowfeed.cc/"
+image: "https://flowfeed.cc/og/home.jpg"
 tags: [mcp]
 ---
 

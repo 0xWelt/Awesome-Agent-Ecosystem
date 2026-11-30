@@ -1,6 +1,7 @@
 ---
 name: "ArtiGram"
 link: "https://artigram.cafeboon.com"
+image: "https://artigram.cafeboon.com/static/og.png"
 tags: [mcp]
 ---
 

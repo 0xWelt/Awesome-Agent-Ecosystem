@@ -1,6 +1,7 @@
 ---
 name: "Alter Ego"
 link: "https://cloudalterego.cafeboon.com"
+image: "https://cloudalterego.cafeboon.com/assets/og.png"
 tags: [mcp]
 ---
 
