@@ -1,7 +1,6 @@
 ---
 name: "Frontman"
 link: "https://frontman.sh"
-image: "https://frontman.sh/og-twitter.png"
 tags: [web]
 ---
 
