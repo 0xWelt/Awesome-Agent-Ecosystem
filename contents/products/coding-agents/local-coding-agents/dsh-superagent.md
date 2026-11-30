@@ -1,6 +1,7 @@
 ---
 name: "DeepSeek Super-agent (prototype)"
 link: "https://github.com/deepseek-ai/dsh-superagent-prototype"
+image: "https://opengraph.githubassets.com/561fccc2555e6383fc70500edb2f89bbf75c3c73a29b67b5b959a2c64606fd04/deepseek-ai/dsh-superagent-prototype"
 tags: [web]
 ---
 

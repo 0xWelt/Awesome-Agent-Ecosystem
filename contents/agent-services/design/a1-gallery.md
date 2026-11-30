@@ -1,6 +1,7 @@
 ---
 name: "A1 Gallery"
 link: "https://www.a1.gallery/"
+image: "https://www.a1.gallery/images/og-default.webp"
 tags: [mcp, skill, chatgpt]
 ---
 
