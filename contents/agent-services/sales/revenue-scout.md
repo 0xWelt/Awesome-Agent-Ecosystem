@@ -1,7 +1,6 @@
 ---
 name: "Revenue Scout"
 link: "https://revenuescout.ai/"
-image: "https://revenuescout.ai/opengraph-image"
 tags: [mcp]
 ---
 
