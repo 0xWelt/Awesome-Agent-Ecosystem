@@ -1,7 +1,6 @@
 ---
 name: "DevLab MCP Scanner"
 link: "https://github.com/devlab-group/mcp-scanner"
-image: "https://mcp.devlab.group/assets/press/og.png"
 tags: [cli]
 ---
 
