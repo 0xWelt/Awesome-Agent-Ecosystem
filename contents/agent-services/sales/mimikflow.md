@@ -1,7 +1,6 @@
 ---
 name: "MimikFlow"
 link: "https://mimikflow.com/"
-image: "https://mimikflow.com/og-image.png?v=6"
 tags: [mcp, chatgpt]
 ---
 
