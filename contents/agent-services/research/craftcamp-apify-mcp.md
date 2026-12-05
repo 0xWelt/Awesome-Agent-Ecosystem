@@ -1,7 +1,6 @@
 ---
 name: "CraftCamp Apify MCP Servers"
 link: "https://craftcamp1.github.io/apify-mcp-servers/"
-image: "https://craftcamp1.github.io/apify-mcp-servers/og-card.png"
 tags: [mcp]
 ---
 
