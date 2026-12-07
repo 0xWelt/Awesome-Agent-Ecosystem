@@ -1,6 +1,7 @@
 ---
 name: "MCP Config Guard"
 link: "https://github.com/CraftCamp1/mcp-config-guard"
+image: "https://opengraph.githubassets.com/b00bee1eec9d97a0593f22dd2f7730681567dc5f08752bf2c6fbf5d34247b9d5/CraftCamp1/mcp-config-guard"
 tags: [cli]
 ---
 

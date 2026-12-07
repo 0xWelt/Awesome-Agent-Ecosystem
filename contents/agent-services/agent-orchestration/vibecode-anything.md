@@ -1,6 +1,7 @@
 ---
 name: "vibecode-anything"
 link: "https://github.com/nguyenthanhthe/vibecode-anything"
+image: "https://opengraph.githubassets.com/222ac584633fdb42a1f3365d07dcf0f171c4b8fd094c95be763d3d8874c87790/nguyenthanhthe/vibecode-anything"
 tags: [mcp, skill, cli]
 ---
 

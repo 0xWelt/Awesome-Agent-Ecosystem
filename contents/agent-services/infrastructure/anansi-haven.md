@@ -1,6 +1,7 @@
 ---
 name: "Anansi Haven"
 link: "https://anansi-haven.anansidata.workers.dev"
+image: "https://opengraph.githubassets.com/fed3794c6490f623a694f31184c02c49411ccdbc1e6baf28dfe2206c9f74b4fe/kburrus64-max/anansi-haven"
 tags: [mcp]
 ---
 
