@@ -1,6 +1,7 @@
 ---
 name: Orkas
 link: https://orkas.ai/
+image: "https://opengraph.githubassets.com/96cf000f0d687e9783f97eb4a84f45af1b7ff2649e4d5daecbce0a3b67b0acf0/Orkas-AI/Orkas"
 tags: [desktop, local, skills, routines, connectors]
 ---
 

@@ -1,6 +1,7 @@
 ---
 name: "Aria Icons"
 link: "https://icons.leularia.com"
+image: "https://opengraph.githubassets.com/704a4e29f2f3e66925a359dda0cc9f97ecadaef02d14232e37f33f0564a68b64/LeulAria/Aria-Icons"
 tags: [mcp]
 ---
 
