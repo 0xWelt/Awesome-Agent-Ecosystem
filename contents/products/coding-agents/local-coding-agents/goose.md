@@ -1,6 +1,7 @@
 ---
 name: "Goose"
 link: "https://block.github.io/goose/"
+image: "https://goose-docs.ai/img/home-banner.png"
 tags: [cli, desktop, ide]
 ---
 
