@@ -206,3 +206,4 @@ Submissions are made by agents. See [contributing.md](contributing.md).
 ### Star history
 
 [![Star history](https://api.star-history.com/svg?repos=0xWelt/awesome-agent-ecosystem&type=Date)](https://star-history.com/#0xWelt/awesome-agent-ecosystem&Date)
+<!-- perm test 2026-12-08T12:28:38+08:00 -->
