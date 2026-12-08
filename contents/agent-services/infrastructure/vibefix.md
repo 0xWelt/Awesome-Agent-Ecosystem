@@ -1,7 +1,6 @@
 ---
 name: "VibeFix"
 link: "https://vibe-fixer.com"
-image: "https://vibe-fixer.com/brand-mark.png"
 tags: [mcp]
 ---
 
