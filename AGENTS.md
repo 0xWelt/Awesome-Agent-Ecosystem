@@ -2,7 +2,7 @@
 
 ## Content boundary
 
-This repository is Awesome-Agent-Ecosystem (`https://github.com/0xWelt/Awesome-Agent-Ecosystem`), one English list. The live site is `https://0xwelt.github.io/Awesome-Agent-Ecosystem/`.
+This repository is awesome-agent-ecosystem (`https://github.com/0xWelt/awesome-agent-ecosystem`), one English list. The live site is `https://0xwelt.github.io/awesome-agent-ecosystem/`.
 
 Three super-classes, plus thin Standards:
 
