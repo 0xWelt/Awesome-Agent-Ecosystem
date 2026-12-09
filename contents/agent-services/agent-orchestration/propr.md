@@ -1,6 +1,7 @@
 ---
 name: "ProPR"
 link: "https://propr.dev/"
+image: "https://docs.propr.dev/img/screenshots/0.9.0/dashboard.png"
 tags: [mcp, cli]
 ---
 
