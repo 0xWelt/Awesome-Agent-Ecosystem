@@ -28,6 +28,14 @@ The same product must not appear as two files, except a vendor whose official de
 - Every folder has `_meta.md` with YAML `title:` and a short English description in the body. Remove a category folder and its `_meta.md` when that category has no entries. Do not recreate `contents/platforms/` or `contents/harness-extensions/`.
 - yaal indexes `contents/` at whatever depth exists. Agent-service entries still live directly in the 17 category folders: `contents/agent-services/<category>/*.md`. Do not add another directory level under an agent-service category. Terminal sections may be deeper under `contents/products/`. LLM entries are `contents/llms/<company>/<model>.md`. Do not hand-bump the `yaal` submodule from a contents change.
 
+## Other lists
+
+The index of these yaal lists is [yaal](https://github.com/0xWelt/yaal). Do not add an entry here when it belongs in another list:
+
+- Generative image and video models, and products whose core is model-generated images or video, belong in [awesome-aigc](https://github.com/0xWelt/awesome-aigc). A tool that authors the image or video as code and then renders it stays here, under Agent Services / Design.
+- Hardware whose core selling point is AI or an AI agent belongs in [awesome-ai-hardware](https://github.com/0xWelt/awesome-ai-hardware).
+- Reinforcement learning with LLMs, including the RL training stack, belongs in [awesome-llm-rl](https://github.com/0xWelt/awesome-llm-rl).
+
 ## Toolchain
 
 This project consumes the [yaal](yaal/) submodule (Vite+ powered). Use
