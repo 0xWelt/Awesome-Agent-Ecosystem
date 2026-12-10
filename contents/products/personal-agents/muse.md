@@ -7,7 +7,7 @@ tags: [desktop, mobile, cloud, computer-use, skills, connectors]
 
 Muse is Meta's personal AI agent. You give it a goal or an everyday task, and it keeps working on that for you, including after you close the app.
 
-**Runtime:** The Muse app on mobile and desktop, the web at [muse.ai](https://muse.ai/), and WhatsApp, by message or voice. You and your agent share a Muse Secure VM: a persistent, isolated Linux computer in the cloud with a full browser, and you can step in on that computer. Meta's [news post](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) says the rollout is in the US on iOS, Android, and muse.ai, with AI glasses listed as coming later.
+**Runtime:** The Muse app on mobile and desktop, the web at [muse.ai](https://muse.ai/), and WhatsApp, Instagram DMs, and chats in Facebook and Messenger, by message or voice. You and your agent share a Muse Secure VM: a persistent, isolated Linux computer in the cloud with a full browser, and you can step in on that computer. Meta's [news post](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) says the rollout is in the US on iOS, Android, and muse.ai, with AI glasses listed as coming later.
 
 **Acts on:** Apps you connect and the web, from the Secure VM. The product description covers browsing, purchases, documents, reminders, and tracking goals. The news post says Muse checks with you before sending an email or making a purchase, and that you choose whether a connection such as email can send or only read.
 
