@@ -1,7 +1,6 @@
 ---
 name: Super Agent
 link: https://super-agent.team/
-image: https://super-agent.team/imgs/og-home.png
 tags: [desktop, web, remote, local, skills, routines]
 ---
 
@@ -11,4 +10,4 @@ Super Agent is an always-on agent that runs Claude Code or Codex on the computer
 
 **Acts on:** Code and files on your connected computers, through the Claude Code or Codex CLI installed there. Each bot has its own instructions, skills, tools, computer, folder and approval level. A task board tracks the work, and schedules run tasks on a timer on the Pro plan.
 
-**Extensions:** Bots get their own skills and tools, and on Pro you can also send work from WeChat or Telegram. Closed source; free plan, Pro $14.90/month.
+**Extensions:** Bots get their own skills and tools, and on Pro you can also send work from WeChat or Telegram. The local crewbot connector is MIT-licensed and the hosted Super Agent service is proprietary; free plan, Pro $14.90/month.
